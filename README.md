@@ -1,5 +1,5 @@
 # N-beats-deep-learning-for-demand-forecasting
-Implementation of N-beats deep learning algorithm using darts to forecast multiple univariate time series forecasting algorithms
+Implementation of N-beats deep learning algorithm using darts to forecast multiple univariate time series forecasting algorithms.When compared with other univariate time series forecasting models in darts like Holts-Winter Exponential Smoothing Model, Single Exponential Smoothing Model, Double Exponential Smoothing Model, AutoARIMA, Moving Average this model performed better improving the accuracy by 13%.
 # N-BEATS Demand Forecasting — Edeka (Week × Store × L4)
 
 A Jupyter notebook implementing the **N-BEATS** (Neural Basis Expansion Analysis for Time Series) model for weekly retail demand forecasting. Originally adapted from a Hershey POC that ran on monthly statistical items, this version targets sample mocked up data from a POC project at o9 at the **Week × Store × L4 product hierarchy** level.
